@@ -1,13 +1,6 @@
 # Arbeitsblatt 1 – KI-Grundlagen & erster Kontakt
 
-**Gruppe:** ____________________  **Domäne:** ____________________
-**Datum:** ____________
 
-> **Ziel:** Du verstehst, wie ein Sprachmodell grundsätzlich funktioniert, und
-> hast die lokale KI zum ersten Mal selbst ausprobiert.
-> **Hintergrund:** `docs/02_ki-grundlagen.md`
-
----
 QNFQJE
 ## Teil 1 – Theorie (mit Hilfe der Hintergrund-Doku)
 
